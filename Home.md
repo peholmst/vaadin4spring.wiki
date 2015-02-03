@@ -4,7 +4,7 @@
 
 Workaround using Gradle: 
 
-configurations.all {
+`configurations.all {
     resolutionStrategy {
         eachDependency {
             if (it.requested.group == 'org.apache.tomcat.embed') {
@@ -12,4 +12,4 @@ configurations.all {
             }
         }
     }
-}
+}`
